@@ -70,8 +70,8 @@ unshecan() {
 
 isshecan() {
   name=$(nmcli con show --active | sed -n '2p' | awk '{print $1}')
-  echo active connection: $name
-  nmcli con show $name | grep ipv4.dns 
+  echo active connection: $name | in green
+  nmcli con show $name | grep ipv4.dns | in white
 }
 
 pooyan() {
