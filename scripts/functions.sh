@@ -21,7 +21,7 @@ cm() {
 }
 
 totalCode() {
-  find . -name "*.$1" -print0 | xargs -0 wc -l | awk '{total += $1} END {print total}'
+  tokei .
 }
 
 board() {
@@ -57,11 +57,14 @@ docker_cdi() {
 }
 
 shecan() {
-  nmcli con mod Salmani_5G ipv4.dns "178.22.122.100 185.51.200.2"
+  name=$(nmcli con show --active | sed -n '2p' | awk '{print $1}')
+  nmcli con mod $name ipv4.dns "178.22.122.100 185.51.200.2"
   sudo systemctl restart NetworkManager
 }
+
 unshecan() {
-  nmcli con mod Salmani_5G ipv4.dns ""
+  name=$(nmcli con show --active | sed -n '2p' | awk '{print $1}')
+  nmcli con mod $name ipv4.dns ""
   sudo systemctl restart NetworkManager
 }
 
