@@ -31,3 +31,7 @@
 	email = thepooyan@gmail.com
 [credential]
 	helper = store
+[push]
+	autoSetupRemote = true
+[pull]
+	rebase = false
