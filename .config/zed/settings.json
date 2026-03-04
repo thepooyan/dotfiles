@@ -45,14 +45,14 @@
   "inlay_hints": {
     "enabled": false
   },
-  "theme": "Github Dark",
+  "theme": "One Dark",
   "telemetry": {
     "metrics": false,
     "diagnostics": false
   },
   "vim_mode": true,
-  "ui_font_size": 16,
-  "buffer_font_size": 18,
+  "ui_font_size": 14,
+  "buffer_font_size": 14,
   "cursor_blink": false,
   "relative_line_numbers": true,
   "tab_bar": {
@@ -85,7 +85,7 @@
     "cursor_position_button": false
   },
   "vim": {
-    "use_system_clipboard": "never"
+    "use_system_clipboard": "always"
   },
   "languages": {
     "LaTeX": {
