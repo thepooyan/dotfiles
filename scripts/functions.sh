@@ -68,6 +68,12 @@ unshecan() {
   sudo systemctl restart NetworkManager
 }
 
+isshecan() {
+  name=$(nmcli con show --active | sed -n '2p' | awk '{print $1}')
+  echo active connection: $name
+  nmcli con show $name | grep ipv4.dns 
+}
+
 pooyan() {
   nmcli dev wifi rescan
   nmcli dev wifi connect pooyan password $(pass show wifi/pooyan)
