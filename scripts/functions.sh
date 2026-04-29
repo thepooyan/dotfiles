@@ -1,5 +1,10 @@
 #!/bin/bash
 
+mountDev() {
+  sudo mount /dev/sda4 /mnt/a
+  sudo mount /dev/sda2 /mnt/e
+}
+
 listFileTypes() {
  find . -type f -name '*.*' | sed -n 's/.*\.//p' | sort -u
 }
@@ -155,7 +160,7 @@ not() {
 }
 
 vaults() {
-  cd "/home/pooyan/0 Pooyan/Obsidian" 
+  cd "/home/pooyan/Pooyan/Obsidian" 
   ar="$(ls | fzf)"
   if [ ! -n "$ar" ]; then
     echo what?
