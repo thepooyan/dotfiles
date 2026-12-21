@@ -1,8 +1,10 @@
 #!/bin/bash
 
 mountDev() {
-  sudo mount /dev/sda4 /mnt/a
-  sudo mount /dev/sda2 /mnt/e
+  sudo mount /dev/sda1 /mnt/a
+  sudo mount /dev/sda2 /mnt/b
+  sudo mount /dev/sda3 /mnt/c
+  sudo mount /dev/sda4 /mnt/d
 }
 
 listFileTypes() {
