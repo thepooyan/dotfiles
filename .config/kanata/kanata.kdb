@@ -10,29 +10,30 @@
   delegate-to-first-layer yes
 )
 (defalias
-  caps (multi f24 (tap-hold 150 150 esc (layer-while-held navigation)))
+  norepeat kana
+  caps (multi @norepeat (tap-hold 150 150 esc (layer-while-held navigation)))
   
-  a (multi f24 (tap-hold-release 200 200 a lalt)) 
-  s (multi f24 (tap-hold-release 200 200 s lsft))
-  d (multi f24 (tap-hold-release 200 200 d lctl))
-  f (multi f24 (tap-hold-release 200 200 f lmet))
+  a (multi @norepeat (tap-hold-release 200 200 a lalt)) 
+  s (multi @norepeat (tap-hold-release 200 200 s lsft))
+  d (multi @norepeat (tap-hold-release 200 200 d lctl))
+  f (multi @norepeat (tap-hold-release 200 200 f lmet))
 
-  j (multi f24 (tap-hold-release 200 200 j lmet))
-  k (multi f24 (tap-hold-release 200 200 k lctl))
-  l (multi f24 (tap-hold-release 200 200 l lsft))
-  ; (multi f24 (tap-hold-release 200 200 ret lalt) )
+  j (multi @norepeat (tap-hold-release 200 200 j lmet))
+  k (multi @norepeat (tap-hold-release 200 200 k lctl))
+  l (multi @norepeat (tap-hold-release 200 200 l lsft))
+  ; (multi @norepeat (tap-hold-release 200 200 ret lalt) )
 
-  g (multi f24 (tap-hold-release 200 200 g (layer-while-held numbers)))
-  h (multi f24 (tap-hold-release 200 200 h (layer-while-held numbers)))
+  g (multi @norepeat (tap-hold-release 200 200 g (layer-while-held numbers)))
+  h (multi @norepeat (tap-hold-release 200 200 h (layer-while-held numbers)))
 
-  i (multi f24 (tap-hold-release 0 200 i (layer-while-held symbols)))
-  r (multi f24 (tap-hold-release 200 200 r (layer-while-held media)) )
+  i (multi @norepeat (tap-hold-release 0 200 i (layer-while-held symbols)))
+  r (multi @norepeat (tap-hold-release 200 200 r (layer-while-held media)) )
 
-  pu (multi f24 (tap-hold-release 200 200 u (layer-while-held persian-emoji)))
-  u (multi f24 (tap-hold-release 200 200 u (layer-while-held emoji)))
+  pu (multi @norepeat (tap-hold-release 200 200 u (layer-while-held persian-emoji)))
+  u (multi @norepeat (tap-hold-release 200 200 u (layer-while-held emoji)))
 
-  p-spc (multi f24 (tap-hold-release 200 200 spc (layer-while-held persian-util)))
-  spc (multi f24 (tap-hold-release 200 200 spc (layer-while-held util)))
+  p-spc (multi @norepeat (tap-hold-release 200 200 spc (layer-while-held persian-util)))
+  spc (multi @norepeat (tap-hold-release 200 200 spc (layer-while-held util)))
   fspc (fork @spc (unshift tab) (lsft))
 
   switch-eng (multi rctl (layer-switch base-layer))
