@@ -32,7 +32,7 @@ o.rebind("SUPER + J", "Focus down", hl.dsp.focus({ direction = "down" }))
 o.rebind("SUPER + K", "Focus up", hl.dsp.focus({ direction = "up" }))
 o.rebind("SUPER + L", "Focus right", hl.dsp.focus({ direction = "right" }))
 
-o.rebind("SUPER + N", "File manager", { omarchy = "files" })
+o.rebind("SUPER + N", "File manager", { launch = "dolphin" })
 o.rebind("SUPER + G", "Google Chrome", "google-chrome-stable")
 o.rebind("SUPER + D", "Omarchy menu", { menu = "omarchy" })
 
@@ -45,3 +45,5 @@ o.rebind("SUPER + ALT + H", "Resize window left", hl.dsp.window.resize({ x = -10
 o.rebind("SUPER + ALT + L", "Resize window right", hl.dsp.window.resize({ x = 100, y = 0, relative = true }))
 o.rebind("SUPER + ALT + K", "Resize window up", hl.dsp.window.resize({ x = 0, y = -100, relative = true }))
 o.rebind("SUPER + ALT + J", "Resize window down", hl.dsp.window.resize({ x = 0, y = 100, relative = true }))
+
+o.rebind("SUPER + i", "Fullscreen", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
