@@ -29,6 +29,7 @@
 
 o.rebind("SUPER + N", "File manager", { launch = "dolphin" })
 o.rebind("SUPER + G", "Google Chrome", "google-chrome-stable")
+o.rebind("SUPER + Y", "Google Chrome", "google-chrome-stable")
 o.rebind("SUPER + D", "Omarchy menu", { menu = "omarchy" })
 
 o.rebind("SUPER + H", "Focus left", hl.dsp.focus({ direction = "left" }))
@@ -61,3 +62,6 @@ o.rebind("SUPER + i", "Fullscreen", hl.dsp.window.fullscreen({ mode = "fullscree
 
 o.bind("SUPER + U", "Toggle workspace layout", "omarchy-hyprland-workspace-layout-toggle")
 
+o.rebind("SUPER + R", "Toggle window split", hl.dsp.layout("togglesplit"))
+
+o.rebind("SUPER + O", "Former workspace", hl.dsp.focus({ workspace = "previous" }))
