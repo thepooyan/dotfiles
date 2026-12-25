@@ -59,9 +59,15 @@ o.rebind("SUPER + SHIFT + ALT + K", "Move workspace to upper monitor", hl.dsp.wo
 o.rebind("SUPER + SHIFT + ALT + L", "Move workspace to right monitor", hl.dsp.workspace.move({ monitor = "right" }))
 
 o.rebind("SUPER + i", "Fullscreen", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
-
 o.bind("SUPER + U", "Toggle workspace layout", "omarchy-hyprland-workspace-layout-toggle")
-
 o.rebind("SUPER + R", "Toggle window split", hl.dsp.layout("togglesplit"))
-
 o.rebind("SUPER + O", "Former workspace", hl.dsp.focus({ workspace = "previous" }))
+
+o.rebind("SUPER + CTRL + L", "Next workspace", hl.dsp.focus({ workspace = "e+1" }))
+o.rebind("SUPER + CTRL + H", "Previous workspace", hl.dsp.focus({ workspace = "e-1" }))
+
+-- o.rebind("SUPER + CTRL + L", "Next workspace", hl.dsp.focus({ workspace = "r+1" }))
+-- o.rebind("SUPER + CTRL + H", "Previous workspace", hl.dsp.focus({ workspace = "r-1" }))
+
+o.rebind("SUPER + CTRL + J", "Next monitor", hl.dsp.focus({ monitor = "eDP-1" }))
+o.rebind("SUPER + CTRL + K", "Next monitor", hl.dsp.focus({ monitor = "HDMI-A-1" }))
