@@ -30,3 +30,10 @@ require("default.hypr.toggles")
 
 -- Add any other personal Hyprland configuration below.
 -- o.window("qemu", { workspace = "5" })
+
+-- Workspace Grid: touchpad gestures + arrow-key 2D navigation.
+local grid_plugin_root = (os.getenv("HOME") or "")
+  .. "/.config/omarchy/plugins/com.robi.workspace-grid/hypr"
+local grid_plugin_file = grid_plugin_root .. "/grid.lua"
+local f = io.open(grid_plugin_file, "r")
+if f then f:close(); dofile(grid_plugin_file) end

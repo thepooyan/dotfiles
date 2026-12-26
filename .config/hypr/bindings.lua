@@ -48,23 +48,23 @@ o.rebind("SUPER + ALT + K", "Resize window up", hl.dsp.window.resize({ x = 0, y 
 o.rebind("SUPER + ALT + J", "Resize window down", hl.dsp.window.resize({ x = 0, y = 100, relative = true }))
 
 
-o.rebind("SUPER + SHIFT + CTRL + H", "Move window to left monitor", hl.dsp.window.move({ monitor = "left" }))
-o.rebind("SUPER + SHIFT + CTRL + J", "Move window to lower monitor", hl.dsp.window.move({ monitor = "bottom" }))
-o.rebind("SUPER + SHIFT + CTRL + K", "Move window to upper monitor", hl.dsp.window.move({ monitor = "top" }))
-o.rebind("SUPER + SHIFT + CTRL + L", "Move window to right monitor", hl.dsp.window.move({ monitor = "right" }))
+o.rebind("SUPER + SHIFT + ALT + H", "Move window to left monitor", hl.dsp.window.move({ monitor = "left" }))
+o.rebind("SUPER + SHIFT + ALT + J", "Move window to lower monitor", hl.dsp.window.move({ monitor = "bottom" }))
+o.rebind("SUPER + SHIFT + ALT + K", "Move window to upper monitor", hl.dsp.window.move({ monitor = "top" }))
+o.rebind("SUPER + SHIFT + ALT + L", "Move window to right monitor", hl.dsp.window.move({ monitor = "right" }))
 
-o.rebind("SUPER + SHIFT + ALT + H", "Move workspace to left monitor", hl.dsp.workspace.move({ monitor = "left" }))
-o.rebind("SUPER + SHIFT + ALT + J", "Move workspace to lower monitor", hl.dsp.workspace.move({ monitor = "bottom" }))
-o.rebind("SUPER + SHIFT + ALT + K", "Move workspace to upper monitor", hl.dsp.workspace.move({ monitor = "top" }))
-o.rebind("SUPER + SHIFT + ALT + L", "Move workspace to right monitor", hl.dsp.workspace.move({ monitor = "right" }))
+-- o.rebind("SUPER + SHIFT + ALT + H", "Move workspace to left monitor", hl.dsp.workspace.move({ monitor = "left" }))
+-- o.rebind("SUPER + SHIFT + ALT + J", "Move workspace to lower monitor", hl.dsp.workspace.move({ monitor = "bottom" }))
+-- o.rebind("SUPER + SHIFT + ALT + K", "Move workspace to upper monitor", hl.dsp.workspace.move({ monitor = "top" }))
+-- o.rebind("SUPER + SHIFT + ALT + L", "Move workspace to right monitor", hl.dsp.workspace.move({ monitor = "right" }))
 
 o.rebind("SUPER + i", "Fullscreen", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
 o.bind("SUPER + U", "Toggle workspace layout", "omarchy-hyprland-workspace-layout-toggle")
 o.rebind("SUPER + R", "Toggle window split", hl.dsp.layout("togglesplit"))
 o.rebind("SUPER + O", "Former workspace", hl.dsp.focus({ workspace = "previous" }))
 
-o.rebind("SUPER + CTRL + L", "Next workspace", hl.dsp.focus({ workspace = "e+1" }))
-o.rebind("SUPER + CTRL + H", "Previous workspace", hl.dsp.focus({ workspace = "e-1" }))
+-- o.rebind("SUPER + CTRL + L", "Next workspace", hl.dsp.focus({ workspace = "e+1" }))
+-- o.rebind("SUPER + CTRL + H", "Previous workspace", hl.dsp.focus({ workspace = "e-1" }))
 
 -- o.rebind("SUPER + CTRL + L", "Next workspace", hl.dsp.focus({ workspace = "r+1" }))
 -- o.rebind("SUPER + CTRL + H", "Previous workspace", hl.dsp.focus({ workspace = "r-1" }))
