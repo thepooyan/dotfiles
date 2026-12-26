@@ -84,3 +84,7 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 export PATH="$HOME/go/bin:$PATH"
 
 alias td=todo.sh
+
+if [[ -z "$TMUX" ]]; then
+    exec tmux new-session
+fi
