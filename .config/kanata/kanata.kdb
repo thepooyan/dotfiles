@@ -36,8 +36,8 @@
   spc (multi @norepeat (tap-hold-release 200 200 spc (layer-while-held util)))
   fspc (fork @spc (unshift tab) (lsft))
 
-  switch-eng (multi rctl (layer-switch base-layer))
-  switch-per (multi rctl (layer-switch persian))
+  switch-eng (multi ralt (layer-switch base-layer))
+  switch-per (multi ralt (layer-switch persian))
 
   numbers (layer-switch numbers)
   base (layer-switch base-layer)
