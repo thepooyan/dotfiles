@@ -72,3 +72,4 @@ o.rebind("SUPER + O", "Former workspace", hl.dsp.focus({ workspace = "previous" 
 o.rebind("SUPER + CTRL + J", "Next monitor", hl.dsp.focus({ monitor = "eDP-1" }))
 o.rebind("SUPER + CTRL + K", "Next monitor", hl.dsp.focus({ monitor = "HDMI-A-1" }))
 
+o.rebind("SUPER + C", "Open commands menu", "wlogout")
