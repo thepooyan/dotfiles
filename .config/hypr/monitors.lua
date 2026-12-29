@@ -35,3 +35,26 @@
 
 -- Variable refresh rate (0 = off, 1 = always, 2 = fullscreen only, 3 = fullscreen games/video).
 -- hl.config({ misc = { vrr = 2 } })
+
+local monitor_1 = "eDP-1"
+local monitor_2 = "HDMI-A-1"
+
+hl.workspace_rule({ workspace = "1", monitor = monitor_1 })
+hl.workspace_rule({ workspace = "2", monitor = monitor_1 })
+hl.workspace_rule({ workspace = "3", monitor = monitor_1 })
+hl.workspace_rule({ workspace = "4", monitor = monitor_1 })
+hl.workspace_rule({ workspace = "5", monitor = monitor_1 })
+hl.workspace_rule({ workspace = "6", monitor = monitor_1 })
+hl.workspace_rule({ workspace = "7", monitor = monitor_1 })
+hl.workspace_rule({ workspace = "8", monitor = monitor_1 })
+hl.workspace_rule({ workspace = "9", monitor = monitor_1 })
+
+hl.workspace_rule({ workspace = "11", monitor = monitor_2 })
+hl.workspace_rule({ workspace = "12", monitor = monitor_2 })
+hl.workspace_rule({ workspace = "13", monitor = monitor_2 })
+hl.workspace_rule({ workspace = "14", monitor = monitor_2 })
+hl.workspace_rule({ workspace = "15", monitor = monitor_2 })
+hl.workspace_rule({ workspace = "16", monitor = monitor_2 })
+hl.workspace_rule({ workspace = "17", monitor = monitor_2 })
+hl.workspace_rule({ workspace = "18", monitor = monitor_2 })
+hl.workspace_rule({ workspace = "19", monitor = monitor_2 })
