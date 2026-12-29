@@ -4,21 +4,22 @@
 }
 
 window {
-	background-color: rgba(12, 12, 12, 0.5);
+   background-color: rgba(25, 25, 35, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
 }
 
 button {
   border-radius: .5rem;
-  border-color: black;
-	text-decoration-color: #FFFFFF;
   color: #FFFFFF;
-	border-style: solid;
-	border-width: 1px;
-  border-color: #3700B3;
 	background-repeat: no-repeat;
 	background-position: center;
-	background-size: 25%;
+	background-size: 10%;
   margin: .2rem;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
 }
 
 button:focus, button:active, button:hover {
