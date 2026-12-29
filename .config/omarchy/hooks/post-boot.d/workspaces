@@ -1,0 +1,4 @@
+#!/bin/bash
+
+hyprctl dispatch 'hl.dsp.focus({ workspace = "5" })'
+hyprctl dispatch 'hl.dsp.focus({ workspace = "15" })'
