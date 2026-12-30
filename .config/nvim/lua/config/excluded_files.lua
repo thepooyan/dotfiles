@@ -1,0 +1,7 @@
+return {
+	"node_modules",
+	"dist",
+	".next",
+	".turbo",
+	".git",
+}
