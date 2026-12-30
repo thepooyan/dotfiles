@@ -15,12 +15,8 @@ local function toggle_scratchpad(monitor_name, scratchpad_name)
     end
 end
 
-hl.unbind("SUPER + S")
-hl.bind("SUPER + S", function()
-    toggle_scratchpad("HDMI-A-1", "scratchpad2")
-end)
+o.rebind("SUPER + S", "Open right left", function() toggle_scratchpad("HDMI-A-1", "scratchpad2") end)
+o.rebind("SUPER + SHIFT + S", "Move window to left scartchpad", hl.dsp.window.move({ workspace = "special:scratchpad2" }))
 
-hl.unbind("SUPER + A")
-hl.bind("SUPER + A", function()
-    toggle_scratchpad("eDP-1", "scratchpad1")
-end)
+o.rebind("SUPER + A", "Open right scratchpad",function() toggle_scratchpad("eDP-1", "scratchpad1") end)
+o.rebind("SUPER + SHIFT + A", "Move window to right scartchpad", hl.dsp.window.move({ workspace = "special:scratchpad1" }))
