@@ -25,8 +25,11 @@ hl.config({
     rounding = 8,
 
     -- Dim unfocused windows (0.0 = no dim, 1.0 = fully dimmed).
-    dim_inactive = true,
+    dim_inactive = false,
     dim_strength = 0.15,
+    active_opacity = 1.0,
+    inactive_opacity = .9,
+    fullscreen_opacity = 1.0,
   },
 })
 
