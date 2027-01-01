@@ -158,18 +158,32 @@ not() {
     } || {
       echo
       echo push failed!!
-    }      
+    }
 }
 
 vaults() {
-  cd "/home/pooyan/Pooyan/Obsidian" 
+  cd "/home/pooyan/Obsidian/" 
   ar="$(ls | fzf)"
   if [ ! -n "$ar" ]; then
-    echo what?
+    echo choose one :/
     return
   fi
   cd $ar
   vim .
+  if git diff --quiet; then
+    echo "Empty diff"
+    return
+  fi
+
+  git add .
+  git commit -m "$(date +"%D %a %r")"
+  git push origin master && {
+    echo
+      echo push successful!!
+    } || {
+      echo
+      echo push failed!!
+    }
 }
 
 get_pass() {
